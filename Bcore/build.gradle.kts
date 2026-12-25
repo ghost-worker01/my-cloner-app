@@ -16,6 +16,9 @@ android {
     compileSdk = 36
 
     defaultConfig {
+        ndk {
+            abiFilters += listOf("armeabi-v7a", "arm64-v8a")
+        }
         minSdk = 26
         targetSdk = 35
     }
