@@ -35,4 +35,5 @@ dependencies {
     implementation("androidx.core:core:1.13.1")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("com.github.tiann:FreeReflection:3.2.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
 }
