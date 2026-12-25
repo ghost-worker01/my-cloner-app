@@ -4,6 +4,14 @@ plugins {
 }
 
 android {
+    externalNativeBuild {
+        ndkBuild {
+            path = file("src/main/cpp/Android.mk")
+        }
+    }
+    buildFeatures {
+        aidl = true
+    }
     namespace = "top.niunaijun.blackbox"
     compileSdk = 36
 
@@ -20,4 +28,11 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+}
+
+dependencies {
+    implementation("androidx.annotation:annotation:1.8.0")
+    implementation("androidx.core:core:1.13.1")
+    implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("com.github.tiann:FreeReflection:3.2.0")
 }
