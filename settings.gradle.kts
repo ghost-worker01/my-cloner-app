@@ -18,3 +18,5 @@ dependencyResolutionManagement {
 rootProject.name = "my-cloner-app"
 include(":app")
 include(":Bcore")
+include(":black-reflection")
+include(":compiler")
